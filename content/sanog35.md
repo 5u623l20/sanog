@@ -92,7 +92,7 @@ Workshop : 22 Jan - 25 Jan, 2020
 {{< tab tabNum="3" >}}
 
 {{< bootstrap-table "table table-striped" >}}
-| | | Track: 1 | Track: 2 | 
+| | | Track: 1 | Track: 2 |
 |-|-| -------- | -------- |
 | 22-25 January | 09:30 - 18:00<br> ( with 3 usual breaks in between) | [IPv6 Deployment:](http://www.bgp4all.com.au/pfs/training/sanog35/)<br>Dr. Philip Smith (APNIC),<br>Muhammad Yasir Shamim (APNIC Community Trainer)<br>[Workshop Resources](http://www.bgp4all.com.au/pfs/training/sanog35/) | [Network Security :](program.html)<br>Aftab Siddiqui (ISOC),<br>Fahad Ali Khan (CyberNet),<br>Asad Ali (Inbox Business Technologies)<br>[Workshop Resources](program.html) |
 {{< /bootstrap-table >}}
@@ -121,7 +121,8 @@ SANOG XXXV Registration Fees are as follows
 | Workshop Only (4 days) | USD 180.00 | PKR. 28,080.00 |
 | Tutorials and Conference Only (2 Days) | USD 120.00 | PKR. 18,720.00 |
 | One Day Registration (During Tutorial and Conference only) | USD 80.00 | PKR. 12,480.00 |
-  
+{{< /bootstrap-table >}}
+
 The fees will cover Lunches, stationery and tea/coffee during the event days.
 
 > 10% Early Bird Discount till 20th December 2019 and till 10th January 2020 to APNIC Members.
@@ -165,11 +166,11 @@ Tel : +92 21 35680111
 Karachi Marriott Hotel is offering very attractive rates for attendees of SANOGXXXV as it is the venue hotel and many budget hotels are also available nearby. For rates and booking details you may contact the host at [SANOG35 Secretariat](mailto:sanog.event@gmail.com)
 
 > The detail of the venue for SANOG XXXV is :
-> 
+>
 > Karachi Marriott Hotel
-> 
+>
 > 9 Abdullah Haroon Rd, Main Civil Lines, Karachi, Karachi City, Sindh 10444, Pakistan
-> 
+>
 > Tel : +92 21 35680111
 
 ## VISA
@@ -179,4 +180,3 @@ Application for a Conference VISA : Rules and regulations and Fees are best desc
 
 ## Resources
 Downloadable Resources will published here as soon as they are available. Stay tuned...
-
